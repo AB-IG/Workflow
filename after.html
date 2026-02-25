@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basic Plan - Product Card</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      .card {
+        max-width: 340px;
+        width: 100%;
+        margin: 1rem auto;
+        padding: 1.5rem;
+        background-color: #fff;
+        box-shadow: 0 0 10px #ccc;
+        border-radius: 8px;
+      }
+
+      .card__header {
+        margin-bottom: 1rem;
+      }
+
+      .card__title {
+        margin: 0;
+        font-size: clamp(1.25rem, 4vw, 1.5rem);
+        font-weight: bold;
+      }
+
+      .card__price {
+        display: block;
+        margin: 0.5rem 0 1rem;
+        font-size: 1.25rem;
+        color: green;
+      }
+
+      .card__features {
+        list-style: none;
+        margin: 0 0 1.5rem;
+        padding: 0;
+        border-top: 1px solid #eee;
+      }
+
+      .card__features li {
+        padding: 0.5rem 0;
+        border-bottom: 1px solid #eee;
+      }
+
+      .card__features li:last-child {
+        border-bottom: none;
+      }
+
+      .card__cta {
+        display: block;
+        width: 100%;
+        padding: 0.75rem 1.5rem;
+        background: blue;
+        color: white;
+        font-size: 1rem;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+
+      .card__cta:hover {
+        background: darkblue;
+      }
+
+      @media (min-width: 640px) {
+        .card {
+          margin: 2rem auto;
+          padding: 2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <article class="card">
+      <header class="card__header">
+        <h2 class="card__title">Basic Plan</h2>
+        <span class="card__price">$9.99 /month</span>
+      </header>
+
+      <ul class="card__features">
+        <li>1 GB Storage</li>
+        <li>Basic Support</li>
+        <li>All Core Features</li>
+      </ul>
+
+      <footer class="card__footer">
+        <button type="button" class="card__cta">Start Trial</button>
+      </footer>
+    </article>
+  </body>
+</html>
